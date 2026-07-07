@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Portfolio</title>
+</head>
+<body style="
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+  ">
+
+  <!-- Header -->
+  <h1 style="color: #1e3a8a; font-size: 42px;">
+    Lance Mortel
+  </h1>
+
+  <!-- Profile Picture -->
+  <img 
+    src="profile.jpg" 
+    alt="Profile Picture"
+    style="
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #1e3a8a;
+      margin-top: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      margin-bottom: 40px;
+    "
+  />
+
+  <!-- Portfolio Description -->
+   <h2>Who am I?</h2>
+  <p style="
+      max-width: 600px;
+      margin: 30px auto;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #374151;
+      background-color: rgba(255,255,255,0.7);
+      padding: 20px;
+      border-radius: 10px;
+    ">
+    Hi! I'm a passionate web developer who loves creating clean 
+    and user-friendly websites. I'm constantly exploring new technologies 
+    and refining my coding and design skills to build better digital experiences.
+  </p>
+
+  <!-- Hobbies List -->
+   <h2>Hobbies</h2>
+  <ul style="
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      font-size: 18px;
+      color: #1f2937;
+      background-color: rgba(255,255,255,0.7);
+      display: inline-block;
+      padding: 20px 40px;
+      border-radius: 10px;
+    ">
+    <li style="margin: 10px 0;">Watching sitcoms</li>
+    <li style="margin: 10px 0;">Playing the drums</li>
+    <li style="margin: 10px 0;">Travelling with friends and famly</li>
+    <li style="margin: 10px 0;">Learning new skills</li>
+  </ul>
+
+  <!-- Contact Button -->
+<div style="margin-top: 40px;">
+  <button
+    style="
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    "
+    onmouseover="this.style.backgroundColor='#2563eb'; this.style.transform='translateY(-2px)'"
+    onmouseout="this.style.backgroundColor='#1e3a8a'; this.style.transform='translateY(0)'"
+  >
+    Contact Me
+  </button>
+</div>
+
+</body>
+</html>
